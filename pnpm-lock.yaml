@@ -23,10 +23,10 @@ importers:
         version: 1.66.0
       '@sveltejs/adapter-cloudflare':
         specifier: ^8.0.2
-        version: 8.0.2(@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.61.1(@typescript-eslint/types@8.58.2))(typescript@6.0.3)(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(wrangler@4.158.0(@cloudflare/workers-types@5.20261104.1))
+        version: 8.0.2(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.61.1(@typescript-eslint/types@8.58.2))(typescript@6.0.3)(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(wrangler@4.158.0(@cloudflare/workers-types@5.20261104.1))
       '@sveltejs/kit':
-        specifier: ^3.5.2
-        version: 3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.61.1(@typescript-eslint/types@8.58.2))(typescript@6.0.3)(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: ^3.7.0
+        version: 3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.61.1(@typescript-eslint/types@8.58.2))(typescript@6.0.3)(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.3
         version: 7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -1033,8 +1033,8 @@ packages:
       '@sveltejs/kit': ^3.0.0-next.0
       wrangler: ^4.118.0
 
-  '@sveltejs/kit@3.5.2':
-    resolution: {integrity: sha512-NOUA60hur0QRbMbIRtBklUuhm6X4h3xi206E675OEiShd6X1rQvBgvmJm8ERpkV/DMt4hTGdqPgMklPAaH0gjw==}
+  '@sveltejs/kit@3.7.0':
+    resolution: {integrity: sha512-b7RdZz/kVnJNUv1RmX1T1hCaiz9nZ0COPhIHmWS7RFTWhRJ0fV9QnqRU3pv+F65bO6fOhE8IRoBE0/8TazMdAg==}
     engines: {node: '>=22.17'}
     hasBin: true
     peerDependencies:
@@ -3219,14 +3219,14 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/adapter-cloudflare@8.0.2(@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.61.1(@typescript-eslint/types@8.58.2))(typescript@6.0.3)(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(wrangler@4.158.0(@cloudflare/workers-types@5.20261104.1))':
+  '@sveltejs/adapter-cloudflare@8.0.2(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.61.1(@typescript-eslint/types@8.58.2))(typescript@6.0.3)(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(wrangler@4.158.0(@cloudflare/workers-types@5.20261104.1))':
     dependencies:
       '@cloudflare/workers-types': 5.20261104.1
       '@rolldown/pluginutils': 1.0.1
-      '@sveltejs/kit': 3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.61.1(@typescript-eslint/types@8.58.2))(typescript@6.0.3)(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+      '@sveltejs/kit': 3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.61.1(@typescript-eslint/types@8.58.2))(typescript@6.0.3)(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       wrangler: 4.158.0(@cloudflare/workers-types@5.20261104.1)
 
-  '@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.61.1(@typescript-eslint/types@8.58.2))(typescript@6.0.3)(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
+  '@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.58.2))(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.61.1(@typescript-eslint/types@8.58.2))(typescript@6.0.3)(vite@8.4.1(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rolldown/pluginutils': 1.0.1
